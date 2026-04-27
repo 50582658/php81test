@@ -1,0 +1,94 @@
+# download docker desktop : https://www.docker.com/products/docker-desktop/
+version: "3.1"
+services:
+
+  php81-fpm:
+    image: m245php81:0.0.1
+    container_name: m245_php81
+    restart: always
+    volumes:
+      - ./.software/php/etc/conf.d/php.local.ini:/usr/local/etc/php/php.ini:ro
+      - ./.software/php/etc/php-fpm.d/www.local.conf:/usr/local/etc/php-fpm.d/www.conf:ro
+      - ./.software/php/log:/usr/local/log
+      - ./project:/data/www
+    networks:
+      - xndev1
+
+  nginx:
+    image: m245nginx:0.0.1
+    container_name: m245_nginx
+    restart: always
+    ports:
+      - 89:80
+    depends_on:
+      - php81-fpm
+    volumes:
+      - ./.software/nginx/etc/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./.software/nginx/etc/snippets:/etc/nginx/snippets
+      - ./.software/nginx:/data/nginx:cached
+      - ./project:/data/www
+    networks:
+      - xndev1
+
+  redis:
+    image: m245redis:0.0.1
+    container_name: m245_redis
+    restart: always
+    stdin_open: true
+    tty: true
+    command: redis-server --appendonly yes --requirepass liliang
+    ports:
+      - 6370:6379
+    networks:
+      - xndev1
+
+  mysql:
+    image: m245mysql:0.0.1
+    container_name: m2_mysql
+    command: --default-authentication-plugin=mysql_native_password --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    restart: always
+    security_opt:
+      - seccomp:unconfined
+    ports:
+      - 3301:3306
+    volumes:
+      - ./.software/mysql/log:/var/log/mysql
+      - www-mysql:/var/lib/mysql
+    environment:
+      - MYSQL_ROOT_PASSWORD=liliang
+      - MYSQL_USER=liliang
+      - MYSQL_PASSWORD=liliang
+    networks:
+      - xndev1
+
+  elasticsearch:
+    image: m245es:0.0.1
+    container_name: m2_es
+    restart: always
+    environment:
+      - cluster.name=elasticsearch
+      - bootstrap.memory_lock=true
+      - discovery.type=single-node
+      - "ES_JAVA_OPTS=-Xms4g -Xmx4g"
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    ports:
+      - "9209:9200"
+      - "9309:9300"
+    volumes:
+      - es-data:/usr/share/elasticsearch/data
+      - ./.docker/elasticsearch/config/elasticsearch.yml:/usr/share/elasticsearch/config/elasticsearch.yml:ro
+      - ./.docker/elasticsearch/config/jvm.options:/usr/share/elasticsearch/config/jvm.options:ro
+      - ./.docker/elasticsearch/logs:/usr/share/elasticsearch/logs
+    networks:
+      - xndev1
+
+volumes:
+  www-mysql:
+  es-data:
+
+networks:
+  xndev1:
+

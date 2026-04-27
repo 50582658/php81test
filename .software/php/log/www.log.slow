@@ -1,0 +1,591 @@
+
+[18-Apr-2026 10:10:55]  [pool www] pid 7
+script_filename = /data/www/xndockermgt/pub/index.php
+
+[18-Apr-2026 10:10:59]  [pool www] pid 8
+script_filename = /data/www/xndockermgt/pub/index.php
+
+[18-Apr-2026 10:16:03]  [pool www] pid 9
+script_filename = /data/www/xndockermgt/pub/index.php
+
+[18-Apr-2026 10:18:21]  [pool www] pid 14
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff96c16170] create() /data/www/xndockermgt/pub/index.php:26
+
+[18-Apr-2026 10:24:26]  [pool www] pid 19
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff96c19c00] execute() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:90
+[0x0000ffff96c19b10] Magento\Framework\DB\Statement\Pdo\{closure}() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:106
+[0x0000ffff96c199a0] tryExecute() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:91
+[0x0000ffff96c198b0] _execute() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Statement.php:313
+[0x0000ffff96c19690] execute() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Abstract.php:480
+[0x0000ffff96c19510] query() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Pdo/Abstract.php:238
+[0x0000ffff96c19320] query() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:564
+[0x0000ffff96c18ea0] _query() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:634
+[0x0000ffff96c18d70] query() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Abstract.php:737
+[0x0000ffff96c18c60] fetchAll() /data/www/xndockermgt/vendor/magento/framework/Data/Collection/Db/FetchStrategy/Query.php:21
+[0x0000ffff96c18bd0] fetchAll() /data/www/xndockermgt/vendor/magento/framework/Data/Collection/AbstractDb.php:782
+[0x0000ffff96c18a80] _fetchAll() /data/www/xndockermgt/vendor/magento/module-eav/Model/Entity/Collection/AbstractCollection.php:1137
+[0x0000ffff96c187f0] _loadEntities() /data/www/xndockermgt/vendor/magento/module-eav/Model/Entity/Collection/AbstractCollection.php:933
+[0x0000ffff96c18580] load() /data/www/xndockermgt/vendor/magento/module-catalog/Model/ResourceModel/Category/Collection.php:246
+[0x0000ffff96c18480] load() /data/www/xndockermgt/vendor/magento/framework/Data/Collection.php:840
+[0x0000ffff96c183f0] getIterator() /data/www/xndockermgt/vendor/magento/module-catalog/Plugin/Block/Topmenu.php:127
+[0x0000ffff96c181c0] beforeGetIdentities() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:121
+[0x0000ffff96c17d90] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff96c17c00] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/Theme/Block/Html/Topmenu/Interceptor.php:32
+[0x0000ffff96c17b20] getIdentities() /data/www/xndockermgt/vendor/magento/module-page-cache/Model/Layout/LayoutPlugin.php:96
+
+[18-Apr-2026 10:28:43]  [pool www] pid 26
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff96c188e0] query() /data/www/xndockermgt/vendor/magento/framework/Config/Dom.php:336
+[0x0000ffff96c186e0] _getMatchedNode() /data/www/xndockermgt/vendor/magento/framework/Config/Dom.php:167
+[0x0000ffff96c182d0] _mergeNode() /data/www/xndockermgt/vendor/magento/framework/Config/Dom.php:208
+[0x0000ffff96c17ec0] _mergeNode() /data/www/xndockermgt/vendor/magento/framework/Config/Dom.php:147
+[0x0000ffff96c17e10] merge() /data/www/xndockermgt/vendor/magento/framework/Config/Reader/Filesystem.php:153
+[0x0000ffff96c17b20] _readFiles() /data/www/xndockermgt/vendor/magento/framework/Config/Reader/Filesystem.php:132
+[0x0000ffff96c179f0] read() /data/www/xndockermgt/generated/code/Magento/Framework/ObjectManager/Config/Reader/Dom/Proxy.php:95
+[0x0000ffff96c17970] read() /data/www/xndockermgt/vendor/magento/framework/Interception/Config/Config.php:204
+[0x0000ffff96c176f0] generateIntercepted() /data/www/xndockermgt/vendor/magento/framework/Interception/Config/Config.php:190
+[0x0000ffff96c17640] initializeUncompiled() /data/www/xndockermgt/vendor/magento/framework/Interception/Config/Config.php:122
+[0x0000ffff96c17390] __construct() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:121
+[0x0000ffff96c17200] createObject() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:66
+[0x0000ffff96c16f70] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff96c16e30] get() /data/www/xndockermgt/vendor/magento/framework/App/ObjectManager/Environment/Developer.php:84
+[0x0000ffff96c16c10] configureObjectManager() /data/www/xndockermgt/vendor/magento/framework/App/ObjectManagerFactory.php:191
+[0x0000ffff96c16340] create() /data/www/xndockermgt/vendor/magento/framework/App/Bootstrap.php:212
+[0x0000ffff96c16250] __construct() /data/www/xndockermgt/vendor/magento/framework/App/Bootstrap.php:127
+[0x0000ffff96c16170] create() /data/www/xndockermgt/pub/index.php:26
+
+[18-Apr-2026 10:52:50]  [pool www] pid 7
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff9dc17b40] file_get_contents() /data/www/xndockermgt/vendor/magento/framework/Filesystem/Driver/File.php:184
+[0x0000ffff9dc17980] fileGetContents() /data/www/xndockermgt/vendor/magento/framework/Module/ModuleList/Loader.php:121
+[0x0000ffff92e1ad00] getModuleConfigs() /data/www/xndockermgt/vendor/magento/framework/Module/ModuleList/Loader.php:83
+[0x0000ffff9dc176c0] load() /data/www/xndockermgt/vendor/magento/framework/Module/ModuleList.php:72
+[0x0000ffff9dc17560] getAll() /data/www/xndockermgt/vendor/magento/framework/Module/ModuleList.php:91
+[0x0000ffff9dc174b0] getOne() /data/www/xndockermgt/vendor/magento/framework/Module/DbVersionInfo.php:144
+[0x0000ffff9dc17370] isModuleVersionEqual() /data/www/xndockermgt/vendor/magento/framework/Module/DbVersionInfo.php:59
+[0x0000ffff9dc172c0] isSchemaUpToDate() /data/www/xndockermgt/vendor/magento/framework/Module/DbVersionInfo.php:103
+[0x0000ffff9dc17150] getDbVersionErrors() /data/www/xndockermgt/vendor/magento/framework/Module/Plugin/DbStatusValidator.php:136
+[0x0000ffff9dc17090] getGroupedDbVersionErrors() /data/www/xndockermgt/vendor/magento/framework/Module/Plugin/DbStatusValidator.php:70
+[0x0000ffff9dc16db0] beforeDispatch() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:121
+[0x0000ffff9dc16970] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff9dc167e0] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/Framework/App/FrontController/Interceptor.php:23
+[0x0000ffff9dc166f0] dispatch() /data/www/xndockermgt/vendor/magento/framework/App/Http.php:116
+[0x0000ffff9dc163e0] launch() /data/www/xndockermgt/generated/code/Magento/Framework/App/Http/Interceptor.php:23
+[0x0000ffff9dc16300] launch() /data/www/xndockermgt/vendor/magento/framework/App/Bootstrap.php:264
+[0x0000ffff9dc16170] run() /data/www/xndockermgt/pub/index.php:29
+
+[18-Apr-2026 10:52:56]  [pool www] pid 15
+script_filename = /data/www/xndockermgt/pub/static.php
+[0x0000ffff9dc19190] HasMatches() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor/processExtends.php:176
+[0x0000ffff9dc18c50] findMatch() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor/processExtends.php:161
+[0x0000ffff9dc18b40] ExtendMatch() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor/processExtends.php:154
+[0x0000ffff9dc18950] visitRuleset() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:20
+[0x0000ffff9dc187e0] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff9dc18750] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff9dc18580] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff9dc18410] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff9dc18380] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff9dc181b0] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff9dc18040] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor/processExtends.php:24
+[0x0000ffff9dc17ec0] run() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Parser.php:386
+[0x0000ffff9dc17c50] PostVisitors() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Parser.php:183
+[0x0000ffff9dc178c0] getCss() /data/www/xndockermgt/vendor/magento/framework/Css/PreProcessor/Adapter/Less/Processor.php:88
+[0x0000ffff9dc17590] processContent() /data/www/xndockermgt/vendor/magento/framework/View/Asset/PreProcessor/AlternativeSource.php:154
+[0x0000ffff9dc171d0] processContent() /data/www/xndockermgt/vendor/magento/framework/View/Asset/PreProcessor/AlternativeSource.php:112
+[0x0000ffff9dc16f60] process() /data/www/xndockermgt/vendor/magento/module-developer/Model/View/Asset/PreProcessor/PreprocessorStrategy.php:78
+[0x0000ffff9dc16e10] process() /data/www/xndockermgt/vendor/magento/framework/View/Asset/PreProcessor/Pool.php:77
+[0x0000ffff9dc16d40] process() /data/www/xndockermgt/vendor/magento/framework/View/Asset/Source.php:152
+[0x0000ffff9dc16ac0] preProcess() /data/www/xndockermgt/vendor/magento/framework/View/Asset/Source.php:105
+
+[18-Apr-2026 10:54:02]  [pool www] pid 24
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff9dc162f0] curl_exec() /data/www/xndockermgt/vendor/magento/framework/HTTP/Adapter/Curl.php:213
+[0x0000ffff9dc161a0] read() /data/www/xndockermgt/vendor/magento/module-admin-notification/Model/Feed.php:240
+[0x0000ffff9dc15f00] getFeedData() /data/www/xndockermgt/vendor/magento/module-admin-notification/Model/Feed.php:163
+[0x0000ffff9dc15bb0] checkUpdate() /data/www/xndockermgt/vendor/magento/module-admin-notification/Observer/PredispatchAdminActionControllerObserver.php:50
+[0x0000ffff9dc15ae0] execute() /data/www/xndockermgt/vendor/magento/framework/Event/Invoker/InvokerDefault.php:88
+[0x0000ffff9dc15980] _callObserverMethod() /data/www/xndockermgt/vendor/magento/framework/Event/Invoker/InvokerDefault.php:74
+[0x0000ffff9dc15810] dispatch() /data/www/xndockermgt/vendor/magento/module-staging/Model/Event/Manager.php:97
+[0x0000ffff9dc15560] dispatch() /data/www/xndockermgt/generated/code/Magento/Staging/Model/Event/Manager/Proxy.php:95
+[0x0000ffff9dc154d0] dispatch() /data/www/xndockermgt/vendor/magento/framework/App/FrontController.php:271
+[0x0000ffff9dc15370] dispatchPreDispatchEvents() /data/www/xndockermgt/vendor/magento/framework/App/FrontController.php:211
+[0x0000ffff9dc15050] processRequest() /data/www/xndockermgt/vendor/magento/framework/App/FrontController.php:147
+[0x0000ffff9dc14e40] dispatch() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff9dc14db0] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff9dc14970] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff9dc147e0] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/Framework/App/FrontController/Interceptor.php:23
+[0x0000ffff9dc146f0] dispatch() /data/www/xndockermgt/vendor/magento/framework/App/Http.php:116
+[0x0000ffff9dc143e0] launch() /data/www/xndockermgt/generated/code/Magento/Framework/App/Http/Interceptor.php:23
+[0x0000ffff9dc14300] launch() /data/www/xndockermgt/vendor/magento/framework/App/Bootstrap.php:264
+[0x0000ffff9dc14170] run() /data/www/xndockermgt/pub/index.php:29
+
+[18-Apr-2026 10:54:06]  [pool www] pid 17
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff9dc1acc0] curl_exec() /data/www/xndockermgt/vendor/magento/framework/HTTP/Adapter/Curl.php:213
+[0x0000ffff9dc1ab70] read() /data/www/xndockermgt/vendor/magento/module-admin-notification/Model/System/Message/Security.php:107
+[0x0000ffff9dc1a9a0] _isFileAccessible() /data/www/xndockermgt/vendor/magento/module-admin-notification/Model/System/Message/Security.php:85
+[0x0000ffff9dc1a8b0] _canShowNotification() /data/www/xndockermgt/vendor/magento/module-admin-notification/Model/System/Message/Security.php:131
+[0x0000ffff9dc1a850] isDisplayed() /data/www/xndockermgt/vendor/magento/module-admin-notification/Model/ResourceModel/System/Message/Collection/Synchronized.php:32
+[0x0000ffff9dc1a510] _afterLoad() /data/www/xndockermgt/generated/code/Magento/AdminNotification/Model/ResourceModel/System/Message/Collection/Synchronized/Interceptor.php:23
+[0x0000ffff9dc1a430] _afterLoad() /data/www/xndockermgt/vendor/magento/framework/Data/Collection/AbstractDb.php:594
+[0x0000ffff9dc1a220] loadWithFilter() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff9dc1a190] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff9dc19d40] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff9dc19bb0] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/AdminNotification/Model/ResourceModel/System/Message/Collection/Synchronized/Interceptor.php:338
+[0x0000ffff9dc19ab0] loadWithFilter() /data/www/xndockermgt/vendor/magento/framework/Data/Collection/AbstractDb.php:565
+[0x0000ffff9dc19a10] load() /data/www/xndockermgt/generated/code/Magento/AdminNotification/Model/ResourceModel/System/Message/Collection/Synchronized/Interceptor.php:329
+[0x0000ffff9dc19910] load() /data/www/xndockermgt/vendor/magento/framework/Data/Collection.php:840
+[0x0000ffff9dc19880] getIterator() /data/www/xndockermgt/generated/code/Magento/AdminNotification/Model/ResourceModel/System/Message/Collection/Synchronized/Interceptor.php:671
+[0x0000ffff9dc197a0] getIterator() /data/www/xndockermgt/vendor/magento/framework/Data/Collection.php:741
+[0x0000ffff9dc19690] toArray() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff9dc19600] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff9dc191d0] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff9dc19040] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/AdminNotification/Model/ResourceModel/System/Message/Collection/Synchronized/Interceptor.php:635
+
+[18-Apr-2026 10:54:12]  [pool www] pid 43
+script_filename = /data/www/xndockermgt/pub/static.php
+[0x0000ffff9dc16d20] visitRuleset() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:20
+[0x0000ffff9dc16bb0] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff9dc16b20] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff9dc16950] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff9dc167e0] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff9dc16750] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff9dc16580] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff9dc16410] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff9dc16380] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff9dc161b0] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff9dc16040] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor/processExtends.php:24
+[0x0000ffff9dc15ec0] run() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Parser.php:386
+[0x0000ffff9dc15c50] PostVisitors() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Parser.php:183
+[0x0000ffff9dc158c0] getCss() /data/www/xndockermgt/vendor/magento/framework/Css/PreProcessor/Adapter/Less/Processor.php:88
+[0x0000ffff9dc15590] processContent() /data/www/xndockermgt/vendor/magento/framework/View/Asset/PreProcessor/AlternativeSource.php:154
+[0x0000ffff9dc151d0] processContent() /data/www/xndockermgt/vendor/magento/framework/View/Asset/PreProcessor/AlternativeSource.php:112
+[0x0000ffff9dc14f60] process() /data/www/xndockermgt/vendor/magento/module-developer/Model/View/Asset/PreProcessor/PreprocessorStrategy.php:78
+[0x0000ffff9dc14e10] process() /data/www/xndockermgt/vendor/magento/framework/View/Asset/PreProcessor/Pool.php:77
+[0x0000ffff9dc14d40] process() /data/www/xndockermgt/vendor/magento/framework/View/Asset/Source.php:152
+[0x0000ffff9dc14ac0] preProcess() /data/www/xndockermgt/vendor/magento/framework/View/Asset/Source.php:105
+
+[18-Apr-2026 10:54:21]  [pool www] pid 13
+script_filename = /data/www/xndockermgt/pub/static.php
+[0x0000ffff9dc156f0] file_get_contents() /data/www/xndockermgt/vendor/magento/framework/Filesystem/Driver/File.php:184
+[0x0000ffff9dc15530] fileGetContents() /data/www/xndockermgt/vendor/magento/framework/Filesystem/File/Read.php:103
+[0x0000ffff9dc15490] readAll() /data/www/xndockermgt/vendor/magento/module-translation/Model/Js/DataProvider.php:105
+[0x0000ffff9dc15170] getData() /data/www/xndockermgt/vendor/magento/module-translation/Model/Json/PreProcessor.php:105
+[0x0000ffff9dc14e10] process() /data/www/xndockermgt/vendor/magento/framework/View/Asset/PreProcessor/Pool.php:77
+[0x0000ffff9dc14d40] process() /data/www/xndockermgt/vendor/magento/framework/View/Asset/Source.php:152
+[0x0000ffff9dc14ac0] preProcess() /data/www/xndockermgt/vendor/magento/framework/View/Asset/Source.php:105
+[0x0000ffff9dc14980] getFile() /data/www/xndockermgt/vendor/magento/framework/View/Asset/File.php:159
+[0x0000ffff9dc14840] getSourceFile() /data/www/xndockermgt/vendor/magento/framework/App/StaticResource.php:185
+[0x0000ffff9dc142c0] launch() /data/www/xndockermgt/vendor/magento/framework/App/Bootstrap.php:264
+[0x0000ffff9dc14130] run() /data/www/xndockermgt/pub/static.php:13
+
+[18-Apr-2026 10:54:40]  [pool www] pid 42
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff9dc198c0] curl_exec() /data/www/xndockermgt/vendor/magento/framework/HTTP/Client/Curl.php:409
+[0x0000ffff9dc19230] makeRequest() /data/www/xndockermgt/vendor/magento/framework/HTTP/Client/Curl.php:229
+[0x0000ffff9dc191c0] get() /data/www/xndockermgt/vendor/magento/module-release-notification/Model/ContentProvider/Http/HttpContentProvider.php:96
+[0x0000ffff9dc190b0] getResponse() /data/www/xndockermgt/vendor/magento/module-release-notification/Model/ContentProvider/Http/HttpContentProvider.php:85
+[0x0000ffff9dc18fc0] retrieveContent() /data/www/xndockermgt/vendor/magento/module-release-notification/Model/ContentProvider/Http/HttpContentProvider.php:60
+[0x0000ffff9dc18e50] getContent() /data/www/xndockermgt/vendor/magento/module-release-notification/Ui/DataProvider/Modifier/Notifications.php:206
+[0x0000ffff9dc18b90] getNotificationContent() /data/www/xndockermgt/vendor/magento/module-release-notification/Ui/DataProvider/Modifier/Notifications.php:108
+[0x0000ffff9dc18a00] modifyMeta() /data/www/xndockermgt/vendor/magento/module-release-notification/Ui/DataProvider/NotificationDataProvider.php:104
+[0x0000ffff9dc18930] getMeta() /data/www/xndockermgt/vendor/magento/framework/View/Element/UiComponentFactory.php:330
+[0x0000ffff9dc187d0] mergeMetadata() /data/www/xndockermgt/vendor/magento/framework/View/Element/UiComponentFactory.php:231
+[0x0000ffff9dc181d0] create() /data/www/xndockermgt/vendor/magento/framework/View/Layout/Generator/UiComponent.php:140
+[0x0000ffff9dc17fc0] generateComponent() /data/www/xndockermgt/vendor/magento/framework/View/Layout/Generator/UiComponent.php:103
+[0x0000ffff9dc17c50] process() /data/www/xndockermgt/vendor/magento/framework/View/Layout/GeneratorPool.php:93
+[0x0000ffff9dc17b60] process() /data/www/xndockermgt/vendor/magento/framework/View/Layout.php:365
+[0x0000ffff9dc17760] generateElements() /data/www/xndockermgt/generated/code/Magento/Framework/View/Layout/Interceptor.php:68
+[0x0000ffff9dc17680] generateElements() /data/www/xndockermgt/vendor/magento/framework/View/Layout/Builder.php:129
+[0x0000ffff9dc174e0] generateLayoutBlocks() /data/www/xndockermgt/vendor/magento/framework/View/Page/Builder.php:65
+[0x0000ffff9dc17470] generateLayoutBlocks() /data/www/xndockermgt/vendor/magento/framework/View/Layout/Builder.php:65
+[0x0000ffff9dc173b0] build() /data/www/xndockermgt/vendor/magento/framework/View/Layout.php:271
+[0x0000ffff9dc17320] build() /data/www/xndockermgt/vendor/magento/framework/View/Layout.php:896
+
+[18-Apr-2026 10:54:41]  [pool www] pid 41
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff9dc19860] usleep() /data/www/xndockermgt/vendor/colinmollenhour/php-redis-session-abstract/src/Cm/RedisSession/Handler.php:580
+[0x0000ffff9dc18c40] read() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler/Redis.php:98
+[0x0000ffff9dc18b20] read() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler.php:212
+[0x0000ffff9dc18960] callSafely() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler.php:125
+[0x0000ffff9dc187a0] read() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:186
+[0x0000ffff9dc18750] session_start() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:186
+[0x0000ffff9dc183f0] start() /data/www/xndockermgt/generated/code/Magento/Backend/Model/Auth/Session/Interceptor.php:122
+[0x0000ffff9dc18310] start() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:123
+[0x0000ffff9dc18140] __construct() /data/www/xndockermgt/vendor/magento/module-backend/Model/Auth/Session.php:102
+[0x0000ffff9dc17fa0] __construct() /data/www/xndockermgt/generated/code/Magento/Backend/Model/Auth/Session/Interceptor.php:14
+[0x0000ffff9dc17d90] __construct() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:121
+[0x0000ffff9dc17c00] createObject() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:66
+[0x0000ffff9dc17970] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff9dc17830] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+[0x0000ffff9dc174e0] resolveArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:276
+[0x0000ffff9dc171f0] getResolvedArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:239
+[0x0000ffff9dc170f0] resolveArgumentsInRuntime() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:34
+[0x0000ffff9dc16fd0] _resolveArguments() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:59
+[0x0000ffff9dc16d40] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff9dc16c00] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+
+[18-Apr-2026 10:56:57]  [pool www] pid 15
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff9dc19860] usleep() /data/www/xndockermgt/vendor/colinmollenhour/php-redis-session-abstract/src/Cm/RedisSession/Handler.php:580
+[0x0000ffff9dc18c40] read() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler/Redis.php:98
+[0x0000ffff9dc18b20] read() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler.php:212
+[0x0000ffff9dc18960] callSafely() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler.php:125
+[0x0000ffff9dc187a0] read() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:186
+[0x0000ffff9dc18750] session_start() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:186
+[0x0000ffff9dc183f0] start() /data/www/xndockermgt/generated/code/Magento/Backend/Model/Auth/Session/Interceptor.php:122
+[0x0000ffff9dc18310] start() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:123
+[0x0000ffff9dc18140] __construct() /data/www/xndockermgt/vendor/magento/module-backend/Model/Auth/Session.php:102
+[0x0000ffff9dc17fa0] __construct() /data/www/xndockermgt/generated/code/Magento/Backend/Model/Auth/Session/Interceptor.php:14
+[0x0000ffff9dc17d90] __construct() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:121
+[0x0000ffff9dc17c00] createObject() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:66
+[0x0000ffff9dc17970] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff9dc17830] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+[0x0000ffff9dc174e0] resolveArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:276
+[0x0000ffff9dc171f0] getResolvedArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:239
+[0x0000ffff9dc170f0] resolveArgumentsInRuntime() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:34
+[0x0000ffff9dc16fd0] _resolveArguments() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:59
+[0x0000ffff9dc16d40] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff9dc16c00] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+
+[18-Apr-2026 10:56:58]  [pool www] pid 41
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff9dc1a890] execute() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:90
+[0x0000ffff9dc1a7a0] Magento\Framework\DB\Statement\Pdo\{closure}() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:106
+[0x0000ffff9dc1a630] tryExecute() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:91
+[0x0000ffff9dc1a540] _execute() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Statement.php:313
+[0x0000ffff9dc1a320] execute() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Abstract.php:480
+[0x0000ffff9dc1a1a0] query() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Pdo/Abstract.php:238
+[0x0000ffff9dc19fb0] query() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:564
+[0x0000ffff9dc19b30] _query() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:634
+[0x0000ffff9dc19a00] query() /data/www/xndockermgt/generated/code/Magento/Framework/DB/Adapter/Pdo/Mysql/Interceptor.php:95
+[0x0000ffff9dc19900] query() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Abstract.php:756
+[0x0000ffff9dc197f0] fetchRow() /data/www/xndockermgt/generated/code/Magento/Framework/DB/Adapter/Pdo/Mysql/Interceptor.php:1094
+[0x0000ffff9dc196e0] fetchRow() /data/www/xndockermgt/vendor/magento/framework/Model/ResourceModel/Db/AbstractDb.php:333
+[0x0000ffff9dc19500] load() /data/www/xndockermgt/generated/code/Magento/Sales/Model/ResourceModel/Order/Interceptor.php:86
+[0x0000ffff9dc193f0] load() /data/www/xndockermgt/vendor/magento/framework/Model/AbstractModel.php:543
+[0x0000ffff9dc19340] load() /data/www/xndockermgt/generated/code/Sinodis/OrderPayGraphQl/Model/Order/Interceptor.php:3452
+[0x0000ffff9dc19240] load() /data/www/xndockermgt/vendor/magento/module-sales/Model/Order/ShippingAssignmentBuilder.php:79
+[0x0000ffff9dc19040] create() /data/www/xndockermgt/vendor/magento/module-sales/Model/OrderRepository.php:306
+[0x0000ffff9dc18e50] setShippingAssignments() /data/www/xndockermgt/vendor/magento/module-sales/Model/OrderRepository.php:144
+[0x0000ffff9dc18c60] get() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff9dc18bd0] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+
+[20-Apr-2026 03:00:57]  [pool www] pid 7
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d019790] file_exists() /data/www/xndockermgt/vendor/composer/ClassLoader.php:507
+[0x0000ffff7d0191a0] findFileWithExtension() /data/www/xndockermgt/vendor/composer/ClassLoader.php:459
+[0x0000ffff7d018f70] findFile() /data/www/xndockermgt/vendor/composer/ClassLoader.php:427
+[0x0000ffff7d018ed0] loadClass() /data/www/xndockermgt/vendor/magento/framework/GetParameterClassTrait.php:34
+[0x0000ffff7d018e70] __construct() /data/www/xndockermgt/vendor/magento/framework/GetParameterClassTrait.php:34
+[0x0000ffff7d018d40] getParameterClass() /data/www/xndockermgt/vendor/magento/framework/Code/Reader/ClassReader.php:42
+[0x0000ffff7d018ac0] getConstructor() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Definition/Runtime.php:54
+[0x0000ffff7d0189d0] getParameters() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:48
+[0x0000ffff7d018740] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff7d018600] get() /data/www/xndockermgt/vendor/magento/framework/Interception/PluginList/PluginList.php:174
+[0x0000ffff7d018490] getPlugin() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:144
+[0x0000ffff7d018050] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d017ec0] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/Framework/View/TemplateEngineFactory/Interceptor.php:23
+[0x0000ffff7d017dd0] create() /data/www/xndockermgt/vendor/magento/framework/View/TemplateEnginePool.php:47
+[0x0000ffff7d017ce0] get() /data/www/xndockermgt/vendor/magento/framework/View/Element/Template.php:262
+[0x0000ffff7d017950] fetchView() /data/www/xndockermgt/vendor/magento/framework/View/Element/Template.php:293
+[0x0000ffff7d0178c0] _toHtml() /data/www/xndockermgt/vendor/magento/framework/View/Element/AbstractBlock.php:1095
+[0x0000ffff7d0177c0] Magento\Framework\View\Element\{closure}() /data/www/xndockermgt/vendor/magento/framework/View/Element/AbstractBlock.php:1099
+[0x0000ffff7d0175e0] _loadCache() /data/www/xndockermgt/vendor/magento/framework/View/Element/AbstractBlock.php:660
+[0x0000ffff7d017400] toHtml() /data/www/xndockermgt/vendor/magento/framework/View/Result/Page.php:251
+
+[20-Apr-2026 03:01:01]  [pool www] pid 9
+script_filename = /data/www/xndockermgt/pub/static.php
+[0x0000ffff7d0193f0] findMatch() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor/processExtends.php:161
+[0x0000ffff7d0192e0] ExtendMatch() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor/processExtends.php:154
+[0x0000ffff7d0190f0] visitRuleset() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:20
+[0x0000ffff7d018f80] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff7d018ef0] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff7d018d20] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff7d018bb0] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff7d018b20] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff7d018950] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff7d0187e0] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff7d018750] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff7d018580] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff7d018410] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:40
+[0x0000ffff7d018380] visitArray() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Tree/Ruleset.php:65
+[0x0000ffff7d0181b0] accept() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor.php:23
+[0x0000ffff7d018040] visitObj() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Visitor/processExtends.php:24
+[0x0000ffff7d017ec0] run() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Parser.php:386
+[0x0000ffff7d017c50] PostVisitors() /data/www/xndockermgt/vendor/wikimedia/less.php/lib/Less/Parser.php:183
+[0x0000ffff7d0178c0] getCss() /data/www/xndockermgt/vendor/magento/framework/Css/PreProcessor/Adapter/Less/Processor.php:88
+[0x0000ffff7d017590] processContent() /data/www/xndockermgt/vendor/magento/framework/View/Asset/PreProcessor/AlternativeSource.php:154
+
+[20-Apr-2026 03:01:18]  [pool www] pid 9
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d01a160] render() /data/www/xndockermgt/vendor/magento/framework/DB/Select/RendererProxy.php:108
+[0x0000ffff7d01a0d0] render() /data/www/xndockermgt/vendor/magento/framework/DB/Select.php:517
+[0x0000ffff7d01a050] assemble() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Select.php:1374
+[0x0000ffff7d019f80] __toString() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:669
+[0x0000ffff7d019d50] _prepareQuery() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:563
+[0x0000ffff7d0198d0] _query() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:634
+[0x0000ffff7d0197a0] query() /data/www/xndockermgt/generated/code/Magento/Framework/DB/Adapter/Pdo/Mysql/Interceptor.php:95
+[0x0000ffff7d0196a0] query() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Abstract.php:756
+[0x0000ffff7d019590] fetchRow() /data/www/xndockermgt/generated/code/Magento/Framework/DB/Adapter/Pdo/Mysql/Interceptor.php:1094
+[0x0000ffff7d019480] fetchRow() /data/www/xndockermgt/vendor/magento/framework/Model/ResourceModel/Db/AbstractDb.php:333
+[0x0000ffff7d0192a0] load() /data/www/xndockermgt/generated/code/Magento/Sales/Model/ResourceModel/Order/Interceptor.php:86
+[0x0000ffff7d019190] load() /data/www/xndockermgt/vendor/magento/framework/Model/AbstractModel.php:543
+[0x0000ffff7d0190e0] load() /data/www/xndockermgt/generated/code/Sinodis/OrderPayGraphQl/Model/Order/Interceptor.php:3452
+[0x0000ffff7d018fe0] load() /data/www/xndockermgt/vendor/magento/module-gift-message/Model/OrderRepository.php:82
+[0x0000ffff7d018e10] get() /data/www/xndockermgt/vendor/magento/module-gift-message/Model/Plugin/OrderGet.php:87
+[0x0000ffff7d018c90] getOrderGiftMessage() /data/www/xndockermgt/vendor/magento/module-gift-message/Model/Plugin/OrderGet.php:66
+[0x0000ffff7d018bd0] afterGet() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:146
+[0x0000ffff7d018790] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d018600] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/Sales/Model/OrderRepository/Interceptor.php:23
+[0x0000ffff7d018510] get() /data/www/xndockermgt/app/code/Sinodis/SalesOrder/Ui/Component/Listing/DataProvider.php:190
+
+[20-Apr-2026 03:01:18]  [pool www] pid 18
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d019860] usleep() /data/www/xndockermgt/vendor/colinmollenhour/php-redis-session-abstract/src/Cm/RedisSession/Handler.php:580
+[0x0000ffff7d018c40] read() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler/Redis.php:98
+[0x0000ffff7d018b20] read() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler.php:212
+[0x0000ffff7d018960] callSafely() /data/www/xndockermgt/vendor/magento/framework/Session/SaveHandler.php:125
+[0x0000ffff7d0187a0] read() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:186
+[0x0000ffff7d018750] session_start() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:186
+[0x0000ffff7d0183f0] start() /data/www/xndockermgt/generated/code/Magento/Backend/Model/Auth/Session/Interceptor.php:122
+[0x0000ffff7d018310] start() /data/www/xndockermgt/vendor/magento/framework/Session/SessionManager.php:123
+[0x0000ffff7d018140] __construct() /data/www/xndockermgt/vendor/magento/module-backend/Model/Auth/Session.php:102
+[0x0000ffff7d017fa0] __construct() /data/www/xndockermgt/generated/code/Magento/Backend/Model/Auth/Session/Interceptor.php:14
+[0x0000ffff7d017d90] __construct() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:121
+[0x0000ffff7d017c00] createObject() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:66
+[0x0000ffff7d017970] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff7d017830] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+[0x0000ffff7d0174e0] resolveArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:276
+[0x0000ffff7d0171f0] getResolvedArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:239
+[0x0000ffff7d0170f0] resolveArgumentsInRuntime() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:34
+[0x0000ffff7d016fd0] _resolveArguments() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:59
+[0x0000ffff7d016d40] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff7d016c00] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+
+[20-Apr-2026 06:12:54]  [pool www] pid 34
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d01f370] execute() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:90
+[0x0000ffff7d01f280] Magento\Framework\DB\Statement\Pdo\{closure}() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:106
+[0x0000ffff7d01f110] tryExecute() /data/www/xndockermgt/vendor/magento/framework/DB/Statement/Pdo/Mysql.php:91
+[0x0000ffff7d01f020] _execute() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Statement.php:313
+[0x0000ffff7d01ee00] execute() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Abstract.php:480
+[0x0000ffff7d01ec80] query() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Pdo/Abstract.php:238
+[0x0000ffff7d01ea90] query() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:564
+[0x0000ffff7d01e610] _query() /data/www/xndockermgt/vendor/magento/framework/DB/Adapter/Pdo/Mysql.php:634
+[0x0000ffff7d01e4e0] query() /data/www/xndockermgt/generated/code/Magento/Framework/DB/Adapter/Pdo/Mysql/Interceptor.php:95
+[0x0000ffff7d01e3e0] query() /data/www/xndockermgt/vendor/magento/zendframework1/library/Zend/Db/Adapter/Abstract.php:737
+[0x0000ffff7d01e2d0] fetchAll() /data/www/xndockermgt/generated/code/Magento/Framework/DB/Adapter/Pdo/Mysql/Interceptor.php:1085
+[0x0000ffff7d01e1c0] fetchAll() /data/www/xndockermgt/vendor/magento/framework/Data/Collection/Db/FetchStrategy/Query.php:21
+[0x0000ffff7d01e130] fetchAll() /data/www/xndockermgt/vendor/magento/framework/Data/Collection/AbstractDb.php:782
+[0x0000ffff7d01dfe0] _fetchAll() /data/www/xndockermgt/vendor/magento/framework/Data/Collection/AbstractDb.php:677
+[0x0000ffff7d01ded0] getData() /data/www/xndockermgt/app/code/Sinodis/SalesOrder/Model/ResourceModel/Order/Grid/Collection.php:105
+[0x0000ffff7d01dae0] getData() /data/www/xndockermgt/generated/code/Sinodis/SalesOrder/Model/ResourceModel/Order/Grid/Collection/Interceptor.php:23
+[0x0000ffff7d01da00] getData() /data/www/xndockermgt/vendor/magento/framework/Data/Collection/AbstractDb.php:580
+[0x0000ffff7d01d7f0] loadWithFilter() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff7d01d760] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff7d01d310] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+
+[20-Apr-2026 06:12:58]  [pool www] pid 7
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d019fb0] addFieldToFilter() /data/www/xndockermgt/generated/code/Sinodis/SalesGraphQl/Model/ResourceModel/Order/Address/Collection/Interceptor.php:401
+[0x0000ffff7d019eb0] addFieldToFilter() /data/www/xndockermgt/vendor/magento/module-sales/Model/ResourceModel/Order/Collection/AbstractCollection.php:70
+[0x0000ffff7d019d90] setOrderFilter() /data/www/xndockermgt/generated/code/Sinodis/SalesGraphQl/Model/ResourceModel/Order/Address/Collection/Interceptor.php:41
+[0x0000ffff7d019ca0] setOrderFilter() /data/www/xndockermgt/vendor/magento/module-sales/Model/Order.php:1389
+[0x0000ffff7d019990] getAddressesCollection() /data/www/xndockermgt/generated/code/Sinodis/OrderPayGraphQl/Model/Order/Interceptor.php:437
+[0x0000ffff7d0198b0] getAddressesCollection() /data/www/xndockermgt/vendor/magento/module-sales/Model/Order.php:2222
+[0x0000ffff7d019700] getAddresses() /data/www/xndockermgt/generated/code/Sinodis/OrderPayGraphQl/Model/Order/Interceptor.php:905
+[0x0000ffff7d019620] getAddresses() /data/www/xndockermgt/vendor/magento/module-sales/Model/Order.php:1090
+[0x0000ffff7d019560] getShippingAddress() /data/www/xndockermgt/generated/code/Sinodis/OrderPayGraphQl/Model/Order/Interceptor.php:284
+[0x0000ffff7d019480] getShippingAddress() /data/www/xndockermgt/vendor/magento/module-sales/Model/Order/ShippingBuilder.php:83
+[0x0000ffff7d0192c0] create() /data/www/xndockermgt/vendor/magento/module-sales/Model/Order/ShippingAssignmentBuilder.php:85
+[0x0000ffff7d019040] create() /data/www/xndockermgt/vendor/magento/module-sales/Model/OrderRepository.php:306
+[0x0000ffff7d018e50] setShippingAssignments() /data/www/xndockermgt/vendor/magento/module-sales/Model/OrderRepository.php:144
+[0x0000ffff7d018c60] get() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff7d018bd0] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff7d018790] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d018600] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/Sales/Model/OrderRepository/Interceptor.php:23
+[0x0000ffff7d018510] get() /data/www/xndockermgt/app/code/Sinodis/SalesOrder/Ui/Component/Listing/DataProvider.php:190
+[0x0000ffff7d017fe0] getTaxAmount() /data/www/xndockermgt/app/code/Sinodis/SalesOrder/Ui/Component/Listing/DataProvider.php:146
+[0x0000ffff7d017ab0] getData() /data/www/xndockermgt/vendor/magento/module-ui/Component/Listing.php:38
+
+[23-Apr-2026 12:02:03]  [pool www] pid 17
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d0162f0] curl_exec() /data/www/xndockermgt/vendor/magento/framework/HTTP/Adapter/Curl.php:213
+[0x0000ffff7d0161a0] read() /data/www/xndockermgt/vendor/magento/module-admin-notification/Model/Feed.php:240
+[0x0000ffff7d015f00] getFeedData() /data/www/xndockermgt/vendor/magento/module-admin-notification/Model/Feed.php:163
+[0x0000ffff7d015bb0] checkUpdate() /data/www/xndockermgt/vendor/magento/module-admin-notification/Observer/PredispatchAdminActionControllerObserver.php:50
+[0x0000ffff7d015ae0] execute() /data/www/xndockermgt/vendor/magento/framework/Event/Invoker/InvokerDefault.php:88
+[0x0000ffff7d015980] _callObserverMethod() /data/www/xndockermgt/vendor/magento/framework/Event/Invoker/InvokerDefault.php:74
+[0x0000ffff7d015810] dispatch() /data/www/xndockermgt/vendor/magento/module-staging/Model/Event/Manager.php:97
+[0x0000ffff7d015560] dispatch() /data/www/xndockermgt/generated/code/Magento/Staging/Model/Event/Manager/Proxy.php:95
+[0x0000ffff7d0154d0] dispatch() /data/www/xndockermgt/vendor/magento/framework/App/FrontController.php:271
+[0x0000ffff7d015370] dispatchPreDispatchEvents() /data/www/xndockermgt/vendor/magento/framework/App/FrontController.php:211
+[0x0000ffff7d015050] processRequest() /data/www/xndockermgt/vendor/magento/framework/App/FrontController.php:147
+[0x0000ffff7d014e40] dispatch() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff7d014db0] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff7d014970] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d0147e0] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/Framework/App/FrontController/Interceptor.php:23
+[0x0000ffff7d0146f0] dispatch() /data/www/xndockermgt/vendor/magento/framework/App/Http.php:116
+[0x0000ffff7d0143e0] launch() /data/www/xndockermgt/generated/code/Magento/Framework/App/Http/Interceptor.php:23
+[0x0000ffff7d014300] launch() /data/www/xndockermgt/vendor/magento/framework/App/Bootstrap.php:264
+[0x0000ffff7d014170] run() /data/www/xndockermgt/pub/index.php:29
+
+[23-Apr-2026 12:35:49]  [pool www] pid 16
+script_filename = /data/www/xndockermgt/pub/index.php
+
+[23-Apr-2026 12:35:49]  [pool www] pid 19
+script_filename = /data/www/xndockermgt/pub/index.php
+
+[23-Apr-2026 12:35:49]  [pool www] pid 20
+script_filename = /data/www/xndockermgt/pub/index.php
+
+[23-Apr-2026 12:35:49]  [pool www] pid 23
+script_filename = /data/www/xndockermgt/pub/index.php
+
+[23-Apr-2026 12:35:49]  [pool www] pid 24
+script_filename = /data/www/xndockermgt/pub/index.php
+
+[23-Apr-2026 12:36:31]  [pool www] pid 30
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d017c30] strpos() /data/www/xndockermgt/vendor/magento/framework/GraphQlSchemaStitching/GraphQlReader.php:168
+[0x0000ffff7d017a00] getTypesToUse() /data/www/xndockermgt/vendor/magento/framework/GraphQlSchemaStitching/GraphQlReader.php:134
+[0x0000ffff7d017500] read() /data/www/xndockermgt/vendor/magento/framework/GraphQlSchemaStitching/Common/Reader.php:41
+[0x0000ffff7d0173b0] read() /data/www/xndockermgt/vendor/magento/framework/Config/Data.php:105
+[0x0000ffff7d017230] initData() /data/www/xndockermgt/vendor/magento/framework/Config/Data.php:93
+[0x0000ffff7d0170e0] __construct() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:121
+[0x0000ffff7d016f50] createObject() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:66
+[0x0000ffff7d016cc0] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff7d016b80] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+[0x0000ffff7d016830] resolveArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:276
+[0x0000ffff7d016540] getResolvedArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:239
+[0x0000ffff7d016440] resolveArgumentsInRuntime() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:34
+[0x0000ffff7d016320] _resolveArguments() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:59
+[0x0000ffff7d016090] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff7d015f50] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+[0x0000ffff7d015c00] resolveArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:276
+[0x0000ffff7d015910] getResolvedArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:239
+[0x0000ffff7d015810] resolveArgumentsInRuntime() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:34
+[0x0000ffff7d0156f0] _resolveArguments() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:59
+[0x0000ffff7d015460] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+
+[23-Apr-2026 12:36:45]  [pool www] pid 8
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d019130] curl_exec() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Handler/CurlHandler.php:44
+[0x0000ffff7d018fc0] __invoke() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Handler/Proxy.php:28
+[0x0000ffff7d018ee0] GuzzleHttp\Handler\{closure}() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Handler/Proxy.php:48
+[0x0000ffff7d018e10] GuzzleHttp\Handler\{closure}() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/PrepareBodyMiddleware.php:64
+[0x0000ffff7d018b40] __invoke() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Middleware.php:31
+[0x0000ffff7d0189d0] GuzzleHttp\{closure}() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/RedirectMiddleware.php:71
+[0x0000ffff7d018800] __invoke() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Middleware.php:66
+[0x0000ffff7d018720] GuzzleHttp\{closure}() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/HandlerStack.php:75
+[0x0000ffff7d018670] __invoke() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Client.php:333
+[0x0000ffff7d0183a0] transfer() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Client.php:169
+[0x0000ffff7d0181a0] requestAsync() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Client.php:189
+[0x0000ffff7d0180e0] request() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Model/Resolver/GetCustomerUnreadMessage.php:70
+[0x0000ffff7d017be0] resolve() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff7d017b50] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff7d0176d0] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d017540] ___callPlugins() /data/www/xndockermgt/generated/code/Sinodis/ToThirdParty/Model/Resolver/GetCustomerUnreadMessage/Interceptor.php:23
+[0x0000ffff7d017410] resolve() /data/www/xndockermgt/vendor/magento/framework/GraphQl/Query/Resolver/PromiseFactory.php:63
+[0x0000ffff7d0172d0] Magento\Framework\GraphQl\Query\Resolver\{closure}() /data/www/xndockermgt/vendor/webonyx/graphql-php/src/Executor/ReferenceExecutor.php:623
+[0x0000ffff7d017180] resolveFieldValueOrError() /data/www/xndockermgt/vendor/webonyx/graphql-php/src/Executor/ReferenceExecutor.php:550
+[0x0000ffff7d016e20] resolveField() /data/www/xndockermgt/vendor/webonyx/graphql-php/src/Executor/ReferenceExecutor.php:1195
+
+[23-Apr-2026 12:36:47]  [pool www] pid 13
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d0262f0] file_exists() /data/www/xndockermgt/vendor/magento/framework/Filesystem/Driver/File.php:70
+[0x0000ffff7d026170] isExists() /data/www/xndockermgt/vendor/magento/framework/Filesystem/Directory/Read.php:213
+[0x0000ffff7d026090] isExist() /data/www/xndockermgt/vendor/magento/framework/Module/Dir/Reader.php:136
+[0x0000ffff7d025eb0] getFiles() /data/www/xndockermgt/vendor/magento/framework/Module/Dir/Reader.php:111
+[0x0000ffff7d025ce0] getFilesIterator() /data/www/xndockermgt/vendor/magento/framework/Module/Dir/Reader.php:86
+[0x0000ffff7d025c60] getConfigurationFiles() /data/www/xndockermgt/vendor/magento/framework/App/Config/FileResolver.php:65
+[0x0000ffff7d025a20] get() /data/www/xndockermgt/vendor/magento/framework/Config/Reader/Filesystem.php:128
+[0x0000ffff7d0258f0] read() /data/www/xndockermgt/vendor/magento/framework/Config/Data.php:105
+[0x0000ffff7d025770] initData() /data/www/xndockermgt/vendor/magento/framework/Config/Data.php:93
+[0x0000ffff7d025660] __construct() /data/www/xndockermgt/vendor/magento/module-directory/Model/Country/Postcode/Config/Data.php:29
+[0x0000ffff7d025580] __construct() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:121
+[0x0000ffff7d0253f0] createObject() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:66
+[0x0000ffff7d025160] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff7d025020] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+[0x0000ffff7d024cd0] resolveArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:276
+[0x0000ffff7d0249e0] getResolvedArgument() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:239
+[0x0000ffff7d0248e0] resolveArgumentsInRuntime() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:34
+[0x0000ffff7d0247c0] _resolveArguments() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:59
+[0x0000ffff7d024530] create() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/ObjectManager.php:70
+[0x0000ffff7d0243f0] get() /data/www/xndockermgt/vendor/magento/framework/ObjectManager/Factory/AbstractFactory.php:170
+
+[23-Apr-2026 12:38:11]  [pool www] pid 18
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d01e970] curl_exec() /data/www/xndockermgt/vendor/magento/framework/HTTP/Client/Curl.php:409
+[0x0000ffff7d01e2e0] makeRequest() /data/www/xndockermgt/vendor/magento/framework/HTTP/Client/Curl.php:246
+[0x0000ffff7d01e260] post() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Server/SendRequest.php:145
+[0x0000ffff7d01dfb0] getTokenBody() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Server/SendRequest.php:64
+[0x0000ffff7d01dc40] getToken() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Server/SendRequest.php:91
+[0x0000ffff7d01d810] getBody() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Server/CustomerRequest.php:169
+[0x0000ffff7d01d080] sendToScrm() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Server/CustomerRequest.php:219
+[0x0000ffff7d01cc30] customerSendToScrm() /data/www/xndockermgt/app/code/Sinodis/CustomerRegister/Model/ResourceModel/Customer.php:261
+[0x0000ffff7d01cac0] _afterSave() /data/www/xndockermgt/vendor/magento/module-eav/Model/Entity/VersionControl/AbstractEntity.php:92
+[0x0000ffff7d01c770] save() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff7d01c6e0] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff7d01c2a0] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/module-checkout/Model/Plugin/RecollectQuoteOnCustomerGroupChange.php:77
+[0x0000ffff7d01bfb0] aroundSave() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:135
+[0x0000ffff7d01bb70] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d01b9e0] ___callPlugins() /data/www/xndockermgt/generated/code/Sinodis/CustomerRegister/Model/ResourceModel/Customer/Interceptor.php:104
+[0x0000ffff7d01b8f0] save() /data/www/xndockermgt/vendor/magento/framework/Model/AbstractModel.php:658
+[0x0000ffff7d01b860] save() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff7d01b7d0] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff7d01b3a0] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d01b210] ___callPlugins() /data/www/xndockermgt/generated/code/Magento/Customer/Model/Customer/Interceptor.php:779
+
+[23-Apr-2026 12:38:55]  [pool www] pid 17
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d01cf60] error_log() /data/www/xndockermgt/app/code/Sinodis/Core/Helper/Log.php:117
+[0x0000ffff7d01cc50] log() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Observer/SendCustomerAndCompanyToCs.php:133
+[0x0000ffff7d01c490] execute() /data/www/xndockermgt/vendor/magento/framework/Event/Invoker/InvokerDefault.php:88
+[0x0000ffff7d01c330] _callObserverMethod() /data/www/xndockermgt/vendor/magento/framework/Event/Invoker/InvokerDefault.php:74
+[0x0000ffff7d01c1c0] dispatch() /data/www/xndockermgt/vendor/magento/module-staging/Model/Event/Manager.php:97
+[0x0000ffff7d01bf10] dispatch() /data/www/xndockermgt/generated/code/Magento/Staging/Model/Event/Manager/Proxy.php:95
+[0x0000ffff7d01be80] dispatch() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Plugin/SendCsToEcCustomerStatus.php:60
+[0x0000ffff7d01bc00] afterAssignCustomer() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:146
+[0x0000ffff7d01b7b0] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d01b620] ___callPlugins() /data/www/xndockermgt/generated/code/Sinodis/Core/Model/CompanyManagement/Interceptor.php:50
+[0x0000ffff7d01b520] assignCustomer() /data/www/xndockermgt/vendor/magento/module-company/Model/Customer/CompanyAttributes.php:277
+[0x0000ffff7d01b3b0] saveCompanyAttributes() /data/www/xndockermgt/vendor/magento/module-company/Plugin/Customer/Api/CustomerRepository/Save.php:97
+[0x0000ffff7d01b300] afterSave() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:146
+[0x0000ffff7d01aeb0] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/module-customer/Model/Plugin/CustomerRepository/TransactionWrapper.php:44
+[0x0000ffff7d01ad70] aroundSave() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:135
+[0x0000ffff7d01a930] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d01a7a0] ___callPlugins() /data/www/xndockermgt/generated/code/Sinodis/CustomerRegister/Model/ResourceModel/CustomerRepository/Interceptor.php:23
+[0x0000ffff7d01a6a0] save() /data/www/xndockermgt/vendor/magento/module-company/Model/SaveHandler/SuperUser.php:68
+[0x0000ffff7d01a3c0] execute() /data/www/xndockermgt/vendor/magento/module-company/Model/SaveHandlerPool.php:47
+[0x0000ffff7d01a2b0] execute() /data/www/xndockermgt/vendor/magento/module-company/Model/Company/Save.php:82
+
+[23-Apr-2026 12:45:01]  [pool www] pid 21
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d014170] run() /data/www/xndockermgt/pub/index.php:29
+
+[23-Apr-2026 12:52:36]  [pool www] pid 18
+script_filename = /data/www/xndockermgt/pub/index.php
+[0x0000ffff7d019130] curl_exec() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Handler/CurlHandler.php:44
+[0x0000ffff7d018fc0] __invoke() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Handler/Proxy.php:28
+[0x0000ffff7d018ee0] GuzzleHttp\Handler\{closure}() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Handler/Proxy.php:48
+[0x0000ffff7d018e10] GuzzleHttp\Handler\{closure}() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/PrepareBodyMiddleware.php:64
+[0x0000ffff7d018b40] __invoke() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Middleware.php:31
+[0x0000ffff7d0189d0] GuzzleHttp\{closure}() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/RedirectMiddleware.php:71
+[0x0000ffff7d018800] __invoke() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Middleware.php:66
+[0x0000ffff7d018720] GuzzleHttp\{closure}() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/HandlerStack.php:75
+[0x0000ffff7d018670] __invoke() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Client.php:333
+[0x0000ffff7d0183a0] transfer() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Client.php:169
+[0x0000ffff7d0181a0] requestAsync() /data/www/xndockermgt/vendor/guzzlehttp/guzzle/src/Client.php:189
+[0x0000ffff7d0180e0] request() /data/www/xndockermgt/app/code/Sinodis/ToThirdParty/Model/Resolver/GetCustomerUnreadMessage.php:70
+[0x0000ffff7d017be0] resolve() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:58
+[0x0000ffff7d017b50] ___callParent() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:138
+[0x0000ffff7d0176d0] Magento\Framework\Interception\{closure}() /data/www/xndockermgt/vendor/magento/framework/Interception/Interceptor.php:153
+[0x0000ffff7d017540] ___callPlugins() /data/www/xndockermgt/generated/code/Sinodis/ToThirdParty/Model/Resolver/GetCustomerUnreadMessage/Interceptor.php:23
+[0x0000ffff7d017410] resolve() /data/www/xndockermgt/vendor/magento/framework/GraphQl/Query/Resolver/PromiseFactory.php:63
+[0x0000ffff7d0172d0] Magento\Framework\GraphQl\Query\Resolver\{closure}() /data/www/xndockermgt/vendor/webonyx/graphql-php/src/Executor/ReferenceExecutor.php:623
+[0x0000ffff7d017180] resolveFieldValueOrError() /data/www/xndockermgt/vendor/webonyx/graphql-php/src/Executor/ReferenceExecutor.php:550
+[0x0000ffff7d016e20] resolveField() /data/www/xndockermgt/vendor/webonyx/graphql-php/src/Executor/ReferenceExecutor.php:1195
